@@ -3,7 +3,7 @@ main = "src/index.js"
 compatibility_date = "2026-01-15"
 compatibility_flags = ["nodejs_compat"]
 [vars]
-MONGODB_DATABASE = "Betpanda_api"
+MONGODB_DATABASE = "Betpanda"
 MONGODB_COLLECTION = "platform_stats"
 [observability]
 enabled = false
